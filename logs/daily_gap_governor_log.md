@@ -1147,3 +1147,10 @@ Selected gap: GAP-OCODE-RUNTIME-001
 Receipt: daily_receipts/2026-12-05_GAP-OCODE-RUNTIME-001_receipt.json
 Truth status: TESTED_IN_SCOPE
 Scale state: LOCKED
+
+## Daily Gap Governor run
+Date: 2026-12-06
+Selected gap: GAP-OCODE-RUNTIME-001
+Receipt: daily_receipts/2026-12-06_GAP-OCODE-RUNTIME-001_receipt.json
+Truth status: TESTED_IN_SCOPE
+Scale state: LOCKED
